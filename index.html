@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Expense Tracker</title>
+  <meta name="description" content="A personal-use application for tracking and categorizing my own household spending." />
+  <style>
+    :root { --text:#1a1d24; --muted:#5b616e; --line:#e4e6eb; --accent:#2f6fed; --bg:#ffffff; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--bg); color:var(--text);
+           font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+           line-height:1.65; }
+    .wrap { max-width:720px; margin:0 auto; padding:56px 24px 80px; }
+    header { border-bottom:1px solid var(--line); padding-bottom:24px; margin-bottom:32px; }
+    h1 { margin:0 0 6px; font-size:30px; letter-spacing:-.02em; }
+    .tag { color:var(--muted); margin:0; font-size:16px; }
+    h2 { font-size:19px; margin:34px 0 10px; letter-spacing:-.01em; }
+    p, li { color:var(--text); font-size:16px; }
+    ul { padding-left:20px; }
+    li { margin:6px 0; }
+    a { color:var(--accent); }
+    .note { background:#f6f8fc; border:1px solid var(--line); border-radius:10px; padding:16px 18px; }
+    footer { margin-top:48px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:14px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Expense Tracker</h1>
+      <p class="tag">A personal-use application for tracking and categorizing my own household spending.</p>
+    </header>
+
+    <h2>What it is</h2>
+    <p>
+      Expense Tracker is a small, self-hosted application I built for myself to understand where my
+      money goes. It brings my transactions together in one place, sorts them into my own spending
+      categories, and separates personal spending from shared (joint) spending.
+    </p>
+
+    <h2>What it does</h2>
+    <ul>
+      <li>Securely connects to my own financial accounts to retrieve transaction history.</li>
+      <li>Automatically classifies transactions into my spending categories, and filters out
+          transfers, credit-card payments, and income so they are not counted as spending.</li>
+      <li>Lets me review and re-categorize any transaction.</li>
+      <li>Tracks my share of expenses that are split with another person, including recurring splits.</li>
+      <li>Shows monthly summaries of spending by category.</li>
+    </ul>
+
+    <h2>Who it's for</h2>
+    <p>
+      This is a single-user, personal-use tool. It is not a commercial product, it has no other
+      users, and it is not offered as a service to anyone else.
+    </p>
+
+    <h2>How my data is handled</h2>
+    <div class="note">
+      <p style="margin:0">
+        The application runs locally on my own computer and stores its data there. Account
+        credentials are never seen or stored by the application &mdash; banking connections are
+        handled entirely by <a href="https://plaid.com" rel="noopener">Plaid</a>. Full details are in
+        the <a href="privacy.html">Privacy Policy</a>.
+      </p>
+    </div>
+
+    <h2>Contact</h2>
+    <p>
+      Questions about this application can be raised on the
+      <a href="https://github.com/Ani-07/expense-tracker/issues" rel="noopener">project issue tracker</a>.
+    </p>
+
+    <footer>
+      Expense Tracker &middot; personal project &middot; <a href="privacy.html">Privacy Policy</a>
+    </footer>
+  </div>
+</body>
+</html>
